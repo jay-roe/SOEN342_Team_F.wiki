@@ -9,6 +9,7 @@ Anjali Bhardwaj, Micheal Roubeiz, Julian Lussier, Jacques-Andre Roebuck
 - Organization of repo
 - Choosing platforms to compare
 
+## Decisions
 ### Task breakdown
 1. Comparative study (3)
   - 2 people work on each platform
