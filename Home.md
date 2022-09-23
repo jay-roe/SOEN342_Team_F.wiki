@@ -9,3 +9,4 @@ Student ID - Name - GitHub Username
 * 40131285 Julian Lussier - TheDude957
 * 40182167 Melisa Panaccione - melisa1026
 * 40121035 Shivam Veerabudren
+* 40133814 Julien Phan - MrMelon1232
