@@ -1,5 +1,5 @@
 # About
-
+A+ Academy is an E-learning platform tailored to the students’ objectives, and which gives tutors freedom over their availability and hourly rates.
 # Team
 Student ID - Name - GitHub Username
 * 40128691 Jacques-Andre Roebuck - JR-prog
