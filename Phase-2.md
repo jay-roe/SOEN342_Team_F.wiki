@@ -12,21 +12,21 @@ Shared document created for members to work on Vision Document
 
 ## Desisions
 ### Task breakdown & delegation
-Introduction
+Introduction <br/>
 2. Positioning (Jay, Michael, Julian, Elion) <br/>
-     2.1 Problem Statement <br/>
-     2.2 Product Position Statement <br/>
+ㅤㅤㅤ2.1 Problem Statement <br/>
+ㅤㅤㅤ2.2 Product Position Statement <br/>
 3. Stakeholder Descriptions (Jay, Michael, Julian, Elion) <br/>
-     3.1 Stakeholder Summary <br/>
-     3.2 User Summary <br/>
-     3.3 User Environment <br/>
-     3.4 Key Stakeholder or User Needs <br/>
+ㅤㅤㅤ3.1 Stakeholder Summary <br/>
+ㅤㅤㅤ3.2 User Summary <br/>
+ㅤㅤㅤ3.3 User Environment <br/>
+ㅤㅤㅤ3.4 Key Stakeholder or User Needs <br/>
 4. Product Overview (Melisa, etc) <br/>
-     4.1 Product Perspective <br/>
-     4.2 Assumptions and Dependencies <br/>
+ㅤㅤㅤ4.1 Product Perspective <br/>
+ㅤㅤㅤ4.2 Assumptions and Dependencies <br/>
 5. Product Features (aida) <br/>
-     5.1 Core Features <br/>
-     5.2 Other Product Requirements <br/>
+ㅤㅤㅤ5.1 Core Features <br/>
+ㅤㅤㅤ5.2 Other Product Requirements <br/>
 6. Risk and Feasibility <br/>
 7. User Case Diagram  <br/>
 
