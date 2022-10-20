@@ -34,4 +34,4 @@ Introduction
 Further divide work with team members that were absent during meeting
 
 ## Next Meeting
-Tuesday October 23rd 20222
+Tuesday October 23rd 2022
