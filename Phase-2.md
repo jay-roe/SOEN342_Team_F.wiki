@@ -36,7 +36,8 @@ Further divide work with team members that were absent during meeting
 ## Next Meeting
 Tuesday October 23rd 2022
 
-#Meeting #4: Date Oct 21th 2022 3pm-4:00pm
+
+# Meeting #4: Date Oct 21th 2022 3pm-4:00pm
 
 ## Attendees
 Elion Abdyli, Micheal Roubeiz, Jacques-Andre Roebuck, Julian Lussier
