@@ -43,8 +43,12 @@ Tuesday October 23rd 2022
 Elion Abdyli, Micheal Roubeiz, Jacques-Andre Roebuck, Julian Lussier
 
 ## Agenda
--Work on Introduction, and Positionning
-- dsicuss questions to ask stakeholder (TA) on tuesday
+- Work on Introduction, and Positionning
+- Discuss questions to ask stakeholder (TA) on tuesday
+- Create issues and assign members to each
+
+## Actions
+-  Created issues on Github for each section of the Vision Document
 
 ## Descions 
 - Questions to ask TA : 
