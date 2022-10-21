@@ -51,3 +51,5 @@ Elion Abdyli, Micheal Roubeiz, Jacques-Andre Roebuck, Julian Lussier
 ㅤㅤㅤ- Elaboration on the grading scheme.
 ㅤㅤㅤ- Use table format or paragraph format for Positioning section of Vison Document.
 ㅤㅤㅤ- How to determine stakeholders for the system and their associated responsibilities.
+ㅤㅤㅤ- Elaboration on Section 3.3 User Environment.
+
