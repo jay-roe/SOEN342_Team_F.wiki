@@ -12,7 +12,7 @@ Shared document created for members to work on Vision Document
 
 ## Desisions
 ### Task breakdown & delegation
-Introduction <br/>
+1. Introduction <br/>
 2. Positioning (Jay, Michael, Julian, Elion) <br/>
 ㅤㅤㅤ2.1 Problem Statement <br/>
 ㅤㅤㅤ2.2 Product Position Statement <br/>
@@ -35,3 +35,18 @@ Further divide work with team members that were absent during meeting
 
 ## Next Meeting
 Tuesday October 23rd 2022
+
+#Meeting #4: Date Oct 21th 2022 3pm-4:00pm
+
+## Attendees
+Elion Abdyli, Micheal Roubeiz, Jacques-Andre Roebuck, Julian Lussier
+
+## Agenda
+-Work on Introduction, and Positionning
+- dsicuss questions to ask stakeholder (TA) on tuesday
+
+## Descions 
+- Questions to ask TA : 
+ㅤㅤㅤ- Elaboration on the grading scheme.
+ㅤㅤㅤ- Use table format or paragraph format for Positioning section of Vison Document.
+ㅤㅤㅤ- How to determine stakeholders for the system and their associated responsibilities.
