@@ -2,7 +2,7 @@
 
 
 ## Attendees
-Anjali Bhardwaj, Micheal Roubeiz, Julian Lussier, Jacques-Andre Roebuck
+Anjali Bhardwaj, Michael Roubeiz, Julian Lussier, Jacques-Andre Roebuck
 
 ## Agenda
 - Task breakdown & delegation
@@ -32,7 +32,7 @@ Anjali Bhardwaj, Micheal Roubeiz, Julian Lussier, Jacques-Andre Roebuck
 
 
 ## Attendees
-Anjali Bhardwaj, Micheal Roubeiz, Julien Phan, Melisa Panaccione, Shivam Veerabudren, Aida Berhe-Negousse, Jacques-Andre Roebuck
+Anjali Bhardwaj, Michael Roubeiz, Julien Phan, Melisa Panaccione, Shivam Veerabudren, Aida Berhe-Negousse, Jacques-Andre Roebuck
 
 ## Agenda
 - Share findings on each platform
