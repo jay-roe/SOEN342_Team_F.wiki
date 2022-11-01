@@ -1,7 +1,7 @@
 # Meeting #3: Date Oct 20th 2022 4pm-4:20pm
 
 ## Attendees 
-Micheal Roubeiz, Jacques-Andre Roebuck, Julian Lussier, Melisa Panaccione, Elion Abdyli
+Michael Roubeiz, Jacques-Andre Roebuck, Julian Lussier, Melisa Panaccione, Elion Abdyli, Aida Berhe-Negousse
 
 ## Agenda
 - Task breakdown & delegation
@@ -40,7 +40,7 @@ Tuesday October 23rd 2022
 # Meeting #4: Date Oct 21th 2022 3pm-4:00pm
 
 ## Attendees
-Elion Abdyli, Micheal Roubeiz, Jacques-Andre Roebuck, Julian Lussier
+Elion Abdyli, Michael Roubeiz, Jacques-Andre Roebuck, Julian Lussier
 
 ## Agenda
 - Work on Introduction, and Positionning
