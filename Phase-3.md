@@ -1,8 +1,7 @@
 # Meeting #4: Date Nov 26th 2022 6pm-6:30pm
 
 ## Attendees 
-Michael Roubeiz, Jacques-Andre Roebuck, Julian Lussier, Melisa Panaccione, Elion Abdyli, Aida Berhe-Negousse, Anjali Bhardwaj, Julien Phan, Shivam Veerabudren
-
+Michael Roubeiz, Jacques-Andre Roebuck, Julian Lussier, Melisa Panaccione, Elion Abdyli, Aida Berhe-Negousse
 ## Agenda
 - Task breakdown & delegation
 
