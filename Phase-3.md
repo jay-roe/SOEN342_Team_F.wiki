@@ -10,8 +10,8 @@ Michael Roubeiz, Jacques-Andre Roebuck, Julian Lussier, Melisa Panaccione, Elion
 Created powerpoint slides doc, google doc, and figma doc.
 
 ## Decisions
-GUI - Michael Roubeiz, Jacques-Andre Roebuck, Melisa Panaccione
-Quality Assurance - Aida Berhe-Negousse, Elion Abdyli
-Change Management - Julien Phan, Shivam Veerabudren
-Powerpoint slides - Anjali Bhardwaj
+GUI - Michael Roubeiz, Jacques-Andre Roebuck, Melisa Panaccione <br/>
+Quality Assurance - Aida Berhe-Negousse, Elion Abdyli <br/>
+Change Management - Julien Phan, Shivam Veerabudren <br/>
+Powerpoint slides - Anjali Bhardwaj <br/>
 Presentation - Julian Lussier, Anjali Bhardwaj
